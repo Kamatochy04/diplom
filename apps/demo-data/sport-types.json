@@ -1,0 +1,10 @@
+[
+  { "name": "Футбол", "slug": "football", "isTeamSport": true, "isActive": true },
+  { "name": "Волейбол", "slug": "volleyball", "isTeamSport": true, "isActive": true },
+  { "name": "Баскетбол", "slug": "basketball", "isTeamSport": true, "isActive": true },
+  { "name": "Гандбол", "slug": "handball", "isTeamSport": true, "isActive": true },
+  { "name": "Хоккей", "slug": "hockey", "isTeamSport": true, "isActive": true },
+  { "name": "Теннис", "slug": "tennis", "isTeamSport": false, "isActive": true },
+  { "name": "Бег", "slug": "running", "isTeamSport": false, "isActive": true },
+  { "name": "Велоспорт", "slug": "cycling", "isTeamSport": false, "isActive": true }
+]

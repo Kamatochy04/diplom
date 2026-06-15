@@ -1,0 +1,151 @@
+{
+  "password": "demo123",
+  "adminPassword": "admin123",
+  "users": [
+    { "id": "demo-admin-0001", "name": "Admin", "email": "admin@sport.local", "role": "admin", "firstName": "Админ", "lastName": "Sport" },
+    { "id": "demo-org-0001", "name": "Иван Организатор", "email": "organizer1@sport.local", "role": "organizer", "firstName": "Иван", "lastName": "Организатор", "phone": "+375 29 100-00-01", "telegram": "@organizer1" },
+    { "id": "demo-org-0002", "name": "Мария Спортклуб", "email": "organizer2@sport.local", "role": "organizer", "firstName": "Мария", "lastName": "Спортклуб", "phone": "+375 29 100-00-02" },
+    { "id": "demo-player-001", "name": "Алексей Капитан", "email": "player1@sport.local", "role": "participant", "firstName": "Алексей", "lastName": "Капитан" },
+    { "id": "demo-player-002", "name": "Дмитрий Полузащитник", "email": "player2@sport.local", "role": "participant", "firstName": "Дмитрий", "lastName": "Полузащитник" },
+    { "id": "demo-player-003", "name": "Сергей Нападающий", "email": "player3@sport.local", "role": "participant", "firstName": "Сергей", "lastName": "Нападающий" },
+    { "id": "demo-player-004", "name": "Анна Волейбол", "email": "player4@sport.local", "role": "participant", "firstName": "Анна", "lastName": "Волейбол" },
+    { "id": "demo-player-005", "name": "Елена Баскет", "email": "player5@sport.local", "role": "participant", "firstName": "Елена", "lastName": "Баскет" },
+    { "id": "demo-player-006", "name": "Павел Гандбол", "email": "player6@sport.local", "role": "participant", "firstName": "Павел", "lastName": "Гандбол" },
+    { "id": "demo-player-007", "name": "Олег Запасной", "email": "player7@sport.local", "role": "participant", "firstName": "Олег", "lastName": "Запасной" }
+  ],
+  "teams": [
+    { "id": "demo-team-0001", "name": "Гродно Юнайтед", "captainUserId": "demo-player-001", "memberUserIds": ["demo-player-001", "demo-player-002", "demo-player-003"], "description": "Любительская футбольная команда из центра города." },
+    { "id": "demo-team-0002", "name": "Волей Про", "captainUserId": "demo-player-004", "memberUserIds": ["demo-player-004", "demo-player-007"], "description": "Команда для городских волейбольных турниров." },
+    { "id": "demo-team-0003", "name": "Баскет Про", "captainUserId": "demo-player-005", "memberUserIds": ["demo-player-005", "demo-player-006"], "description": "Баскетбольная команда формата 3x3 и 5x5." },
+    { "id": "demo-team-0004", "name": "Гандбол Сити", "captainUserId": "demo-player-006", "memberUserIds": ["demo-player-006", "demo-player-007"], "description": "Молодая гандбольная команда." },
+    { "id": "demo-team-0005", "name": "Север FC", "captainUserId": "demo-player-002", "memberUserIds": ["demo-player-002", "demo-player-003"], "description": "Футбольная команда северного района." },
+    { "id": "demo-team-0006", "name": "Спорт Академия", "captainUserId": "demo-player-003", "memberUserIds": ["demo-player-003", "demo-player-001"], "description": "Сборная спортивной академии." }
+  ],
+  "tournaments": [
+    {
+      "id": "demo-tour-0001",
+      "title": "Кубок Гродно по футболу",
+      "description": "Открытый любительский турнир для команд города. Формат групповой этап + плей-офф.",
+      "sport": "Футбол",
+      "sportSlug": "football",
+      "isTeamSport": true,
+      "maxTeams": 8,
+      "format": "group_playoff",
+      "level": "amateur",
+      "location": "Стадион «Неман», Гродно",
+      "status": "registration_open",
+      "organizerUserId": "demo-org-0001",
+      "daysUntilStart": 14,
+      "daysUntilDeadline": 7
+    },
+    {
+      "id": "demo-tour-0002",
+      "title": "Лига волейбола — весенний сезон",
+      "description": "Командный турнир среди любительских коллективов. Матчи каждые выходные.",
+      "sport": "Волейбол",
+      "sportSlug": "volleyball",
+      "isTeamSport": true,
+      "maxTeams": 6,
+      "format": "round_robin",
+      "level": "amateur",
+      "location": "Спорткомплекс «Олимп», Гродно",
+      "status": "running",
+      "organizerUserId": "demo-org-0001",
+      "daysUntilStart": -3,
+      "daysUntilDeadline": -10
+    },
+    {
+      "id": "demo-tour-0003",
+      "title": "Баскетбол 3x3 — городской финал",
+      "description": "Финальный этап городской серии 3x3. Быстрые матчи и яркая атмосфера.",
+      "sport": "Баскетбол",
+      "sportSlug": "basketball",
+      "isTeamSport": true,
+      "maxTeams": 8,
+      "format": "knockout",
+      "level": "semi_pro",
+      "location": "Площадка у ТЦ «Trinity», Гродно",
+      "status": "finished",
+      "organizerUserId": "demo-org-0002",
+      "daysUntilStart": -30,
+      "daysUntilDeadline": -40
+    },
+    {
+      "id": "demo-tour-0004",
+      "title": "Гандбольный кубок — осень 2026",
+      "description": "Регистрация открыта заранее. Турнир для команд среднего и продвинутого уровня.",
+      "sport": "Гандбол",
+      "sportSlug": "handball",
+      "isTeamSport": true,
+      "maxTeams": 10,
+      "format": "group_playoff",
+      "level": "amateur",
+      "location": "ДС «Гродно-Арена»",
+      "status": "registration_open",
+      "organizerUserId": "demo-org-0002",
+      "daysUntilStart": 45,
+      "daysUntilDeadline": 30
+    }
+  ],
+  "registrations": [
+    { "targetId": "demo-tour-0001", "teamId": "demo-team-0001", "userId": "demo-player-001", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0001", "teamId": "demo-team-0005", "userId": "demo-player-002", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0001", "teamId": "demo-team-0006", "userId": "demo-player-003", "mode": "team", "status": "pending" },
+    { "targetId": "demo-tour-0002", "teamId": "demo-team-0002", "userId": "demo-player-004", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0002", "teamId": "demo-team-0004", "userId": "demo-player-006", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0003", "teamId": "demo-team-0003", "userId": "demo-player-005", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0003", "teamId": "demo-team-0002", "userId": "demo-player-004", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0004", "teamId": "demo-team-0004", "userId": "demo-player-006", "mode": "team", "status": "approved" },
+    { "targetId": "demo-tour-0004", "teamId": "demo-team-0001", "userId": "demo-player-001", "mode": "team", "status": "pending" }
+  ],
+  "tournamentMatches": [
+    { "tournamentId": "demo-tour-0002", "homeTeamId": "demo-team-0002", "awayTeamId": "demo-team-0004", "homeScore": 3, "awayScore": 1, "status": "finished", "daysOffset": -2 },
+    { "tournamentId": "demo-tour-0002", "homeTeamId": "demo-team-0004", "awayTeamId": "demo-team-0002", "homeScore": 2, "awayScore": 3, "status": "finished", "daysOffset": -1 },
+    { "tournamentId": "demo-tour-0003", "homeTeamId": "demo-team-0003", "awayTeamId": "demo-team-0002", "homeScore": 21, "awayScore": 15, "status": "finished", "daysOffset": -28 },
+    { "tournamentId": "demo-tour-0003", "homeTeamId": "demo-team-0002", "awayTeamId": "demo-team-0003", "homeScore": 18, "awayScore": 21, "status": "finished", "daysOffset": -27 },
+    { "tournamentId": "demo-tour-0003", "homeTeamId": "demo-team-0003", "awayTeamId": "demo-team-0002", "homeScore": 21, "awayScore": 19, "status": "finished", "daysOffset": -26 }
+  ],
+  "matches": [
+    {
+      "title": "Открытая футбольная тренировка",
+      "description": "Сбор любителей на вечернюю игру. Уровень: любительский.",
+      "sport": "football",
+      "location": "Парк Жилибера, Гродно",
+      "format": "team",
+      "capacity": 22,
+      "status": "published",
+      "organizerUserId": "demo-org-0001",
+      "daysOffset": 3
+    },
+    {
+      "title": "Волейбол — игра по пятницам",
+      "description": "Регулярная открытая игра для всех желающих.",
+      "sport": "volleyball",
+      "location": "Спортзал ГрГУ, Гродно",
+      "format": "team",
+      "capacity": 12,
+      "status": "published",
+      "organizerUserId": "demo-org-0002",
+      "daysOffset": 5
+    },
+    {
+      "title": "Баскетбол 3x3 — pick-up игра",
+      "description": "Приходите командой или одним игроком — соберём состав на месте.",
+      "sport": "basketball",
+      "location": "Площадка у ТЦ «Trinity»",
+      "format": "team",
+      "capacity": 12,
+      "status": "published",
+      "organizerUserId": "demo-org-0002",
+      "daysOffset": 7
+    }
+  ],
+  "notifications": [
+    { "userId": "demo-player-001", "title": "Заявка одобрена", "message": "Команда «Гродно Юнайтед» принята на турнир «Кубок Гродно по футболу»." },
+    { "userId": "demo-player-004", "title": "Матч завершён", "message": "Результат матча «Волей Про» vs «Гандбол Сити»: 3:1." },
+    { "userId": "demo-org-0001", "title": "Новая заявка", "message": "Команда «Спорт Академия» подала заявку на «Кубок Гродно по футболу»." },
+    { "userId": "demo-player-005", "title": "Турнир завершён", "message": "«Баскетбол 3x3 — городской финал» завершён. Спасибо за участие!" },
+    { "userId": "demo-player-002", "title": "Напоминание", "message": "Через 3 дня открытая футбольная тренировка в парке Жилибера." },
+    { "userId": "demo-org-0002", "title": "Регистрация открыта", "message": "На турнир «Гандбольный кубок — осень 2026» поступила новая заявка." }
+  ]
+}

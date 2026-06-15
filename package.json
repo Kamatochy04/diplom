@@ -1,0 +1,19 @@
+{
+  "name": "sport",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sport Tournaments Grodno — платформа городских спортивных турниров",
+  "scripts": {
+    "dev": "npm run dev --prefix apps",
+    "dev:db": "npm run dev:db --prefix apps",
+    "dev:db:down": "npm run dev:db:down --prefix apps",
+    "dev:strapi:logs": "npm run dev:strapi:logs --prefix apps",
+    "build": "npm run build --prefix apps/sport-server && npm run build --prefix apps/sport-client",
+    "start": "npm run start --prefix apps/sport-server",
+    "seed:demo": "npm run seed:demo --prefix apps",
+    "test": "npm run test:root --prefix apps/sport-server && npm run test --prefix apps/sport-server && npm run test --prefix apps/sport-client"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}

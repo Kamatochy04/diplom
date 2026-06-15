@@ -1,0 +1,51 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: sport-mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: sport_db
+      MYSQL_USER: sport_user
+      MYSQL_PASSWORD: sport_password
+    volumes:
+      - sport_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot_password"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+
+  strapi:
+    build:
+      context: ./apps/sport-strapi
+      dockerfile: Dockerfile
+    container_name: sport-strapi
+    restart: unless-stopped
+    ports:
+      - "1337:1337"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 1337
+      APP_KEYS: devKey1,devKey2,devKey3,devKey4
+      API_TOKEN_SALT: sport-dev-api-token-salt
+      ADMIN_JWT_SECRET: sport-dev-admin-jwt-secret
+      TRANSFER_TOKEN_SALT: sport-dev-transfer-token-salt
+      JWT_SECRET: sport-dev-jwt-secret
+      ENCRYPTION_KEY: sport-dev-encryption-key-32chars!!
+      SEED_DEMO: "true"
+      STRAPI_DEV_API_TOKEN: sport-dev-api-token-change-in-prod
+      SPORT_API_URL: http://host.docker.internal:4000
+      SPORT_WEBHOOK_SECRET: sport-strapi-dev-secret
+    volumes:
+      - sport_strapi_data:/app/.tmp
+      - ./apps/demo-data:/demo-data:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  sport_mysql_data:
+  sport_strapi_data:

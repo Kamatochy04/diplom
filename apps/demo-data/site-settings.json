@@ -1,0 +1,36 @@
+{
+  "siteName": "Sport Events",
+  "siteTagline": "Grodno",
+  "logoAbbreviation": "SE",
+  "aboutText": "Платформа для командных турниров в Гродно и области: собирайте команды, подавайте заявки, создавайте игры турнира и следите за результатами.",
+  "city": "Гродно",
+  "country": "Беларусь",
+  "phone": "+375 29 123-45-67",
+  "email": "support@sport-events.local",
+  "schedule": "Пн-Вс 09:00-22:00",
+  "partnerEmail": "partner@sport-events.local",
+  "partnerHint": "площадки, школы, бренды",
+  "responseTime": "Пн-Вс, ответ в течение 24 часов",
+  "copyrightText": "Sport Events · Любительский спорт · Не является официальным сайтом спортивных федераций.",
+  "footerNote": "Версия интерфейса 1.0 · Сделано для демонстрации и развития локального спортивного сообщества.",
+  "tickerItems": [
+    { "text": "Открытые игры каждую неделю" },
+    { "text": "Быстрая регистрация команд на турниры" },
+    { "text": "Футбол, баскетбол, волейбол и тренировки" },
+    { "text": "Создавайте турниры от лица организации" },
+    { "text": "Следите за статьями и спортивными новостями" },
+    { "text": "Гродно и область в одном спортивном календаре" }
+  ],
+  "footerBadges": [
+    { "text": "Бесплатная регистрация" },
+    { "text": "Любительский уровень" },
+    { "text": "Гродно" }
+  ],
+  "socials": [
+    { "label": "Telegram", "href": "https://t.me/sport_events_grodno", "iconUrl": "https://cdn.simpleicons.org/telegram/26A5E4" },
+    { "label": "VK", "href": "https://vk.com/sport_events_grodno", "iconUrl": "https://cdn.simpleicons.org/vk/0077FF" },
+    { "label": "Instagram", "href": "https://instagram.com/sport_events_grodno", "iconUrl": "https://cdn.simpleicons.org/instagram/E4405F" },
+    { "label": "YouTube", "href": "https://youtube.com/@sport_events_grodno", "iconUrl": "https://cdn.simpleicons.org/youtube/FF0000" },
+    { "label": "X", "href": "https://x.com/sport_events_grodno", "iconUrl": "https://cdn.simpleicons.org/x/000000" }
+  ]
+}

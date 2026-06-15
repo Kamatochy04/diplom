@@ -1,0 +1,13 @@
+{
+  "name": "sport-apps",
+  "private": true,
+  "scripts": {
+    "dev:db": "node scripts/dev-db.mjs",
+    "dev:db:down": "docker compose -f ../docker-compose.yml down",
+    "dev:strapi:logs": "docker compose -f ../docker-compose.yml logs -f strapi",
+    "seed:demo": "npm run seed:demo --prefix sport-server",
+    "dev": "npm run dev --prefix sport-client",
+    "build": "npm run build --prefix sport-server && npm run build --prefix sport-client",
+    "test": "npm run test --prefix sport-server && npm run test --prefix sport-client"
+  }
+}

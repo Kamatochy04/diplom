@@ -1,0 +1,9 @@
+process.env.NODE_ENV = 'test';
+process.env.AUTH_SECRET = 'test-secret';
+process.env.STRAPI_WEBHOOK_SECRET = 'test-webhook-secret';
+process.env.STRAPI_URL = 'http://strapi.test';
+process.env.STRAPI_API_TOKEN = 'test-strapi-token';
+process.env.ENABLE_ACCESS_LOG = 'false';
+process.env.ENABLE_METRICS = 'false';
+process.env.ENABLE_REQUEST_LOGGING = 'false';
+process.env.LOG_LEVEL = 'silent';
